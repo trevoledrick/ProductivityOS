@@ -1,0 +1,148 @@
+:root {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: #111;
+  background: #f6f7fb;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.app {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #fff;
+  border-right: 1px solid #e7e7ef;
+  padding: 18px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.nav { display: grid; gap: 8px; }
+.nav-link {
+  text-decoration: none;
+  color: #222;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+.nav-link:hover { background: #f2f3f8; }
+.nav-link.active { background: #eef0ff; }
+
+.content { padding: 22px; }
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.title { margin: 0; font-size: 22px; }
+.subtitle { margin: 6px 0 0; color: #555; }
+
+.topbar-actions { display: flex; gap: 10px; }
+
+.btn {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+}
+.btn:hover { opacity: 0.98; }
+
+.btn-primary {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: transparent;
+}
+.btn-ghost:hover {
+  background: #f2f3f8;
+  border-color: #eee;
+}
+
+.btn-danger {
+  border: 1px solid rgba(255, 0, 0, 0.35);
+}
+.btn-danger:hover {
+  opacity: 0.95;
+}
+
+.page { margin-top: 10px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 14px;
+}
+
+.card {
+  grid-column: span 4;
+  background: #fff;
+  border: 1px solid #e7e7ef;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.card h2 { margin: 0 0 8px; font-size: 16px; }
+.card p { margin: 0; color: #444; }
+
+.muted { color: #666; }
+
+/* Dashboard page spacing */
+.dashboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Settings page */
+.settings-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.status {
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.divider {
+  margin: 18px 0;
+  opacity: 0.2;
+}
+
+/* Tasks widget helpers (nice-to-have) */
+.task.done span {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+/* Simple responsive tweak */
+@media (max-width: 900px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid #e7e7ef;
+  }
+  .card {
+    grid-column: span 12;
+  }
+}
