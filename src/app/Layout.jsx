@@ -1,6 +1,13 @@
-import { NavLink, Outlet } from "react-router-dom";
+import { NavLink, Outlet, useNavigate } from "react-router-dom";
+import { useState } from "react";
+
+import { emit, EVENTS } from "./events";
+import { toggleTheme, getTheme } from "../features/settings/theme";
 
 export default function Layout() {
+  const navigate = useNavigate();
+  const [theme, setTheme] = useState(getTheme());
+
   return (
     <div className="app">
       <aside className="sidebar">
@@ -39,8 +46,17 @@ export default function Layout() {
           </div>
 
           <div className="topbar-actions">
-            <button className="btn">New</button>
-            <button className="btn btn-primary">Focus</button>
+            <button className="btn" onClick={() => setTheme(toggleTheme())}>
+              {theme === "dark" ? "Light" : "Dark"}
+            </button>
+
+            <button className="btn" onClick={() => emit(EVENTS.QUICK_ADD_TASK)}>
+              New
+            </button>
+
+            <button className="btn btn-primary" onClick={() => navigate("/focus")}>
+              Focus
+            </button>
           </div>
         </header>
 

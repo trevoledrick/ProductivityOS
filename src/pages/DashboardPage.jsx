@@ -1,29 +1,26 @@
 import Dashboard from "../features/dashboard/Dashboard";
-import TasksWidget from "../features/tasks/TasksWidget";
+import Board from "../features/tasks/Board";
 
 export default function DashboardPage() {
   return (
     <div className="dashboard-page">
-      {/* Top stats */}
       <Dashboard />
+      <Board />
 
-      {/* Main grid (widgets) */}
       <div className="grid">
-        <TasksWidget />
-
-        <div className="card">
+        <div className="card" style={{ gridColumn: "span 4" }}>
           <h2>Today</h2>
-          <p>Plan your day, track small wins, and keep momentum.</p>
+          <p className="muted">Use the Planner column “Today”.</p>
         </div>
 
-        <div className="card">
+        <div className="card" style={{ gridColumn: "span 4" }}>
           <h2>Focus</h2>
-          <p>Pomodoro / deep work module comes next.</p>
+          <p className="muted">Use the Planner column “Focus” + Focus page timer.</p>
         </div>
 
-        <div className="card">
+        <div className="card" style={{ gridColumn: "span 4" }}>
           <h2>Notes</h2>
-          <p>Quick capture + search later.</p>
+          <p className="muted">Optional module later (after jul).</p>
         </div>
       </div>
     </div>

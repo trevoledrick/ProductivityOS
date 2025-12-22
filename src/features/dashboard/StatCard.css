@@ -1,16 +1,24 @@
+/* StatCard.css */
+
+/* StatCard bruker samme theme-variabler som app.css */
 .stat-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
   padding: 16px;
-  border-radius: 12px;
-  background: rgba(255,255,255,0.06);
-  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: var(--shadow);
 }
 
 .stat-label {
-  opacity: 0.8;
-  margin: 0;
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 14px;
 }
 
 .stat-value {
-  margin: 8px 0 0;
-  font-size: 24px;
+  margin: 0;
+  color: var(--text);
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
 }

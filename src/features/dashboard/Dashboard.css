@@ -7,21 +7,3 @@
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 1.5rem;
 }
-
-.stat-card {
-  background: #111;
-  border-radius: 12px;
-  padding: 1.5rem;
-  border: 1px solid #222;
-}
-
-.stat-label {
-  font-size: 0.85rem;
-  color: #aaa;
-  margin-bottom: 0.5rem;
-}
-
-.stat-value {
-  font-size: 1.8rem;
-  font-weight: 600;
-}
